@@ -68,6 +68,7 @@ class DoublyLinkedList {
         this.length++;
         return this;
     }
+    // DLL PARTION LIST
 
     partitionList(x) {
         if (this.head === null) return;
